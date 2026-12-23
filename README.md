@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/logo.png" width="112" alt="Birdwyn logo">
+<img src="docs/images/logo-tile.png" width="112" alt="Birdwyn logo">
 
 # Birdwyn
 
