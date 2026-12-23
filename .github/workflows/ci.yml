@@ -1,0 +1,24 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python compiles
+        run: python -m py_compile server/*.py go2rtc/cast.py
+      - name: Shell scripts parse
+        run: for f in scripts/*.sh go2rtc/*.sh apk/build.sh; do bash -n "$f"; done
+      - name: Relay parses
+        run: node --check worker/src/index.js
+      - name: No personal files committed
+        run: |
+          ! git ls-files | grep -E '(^|/)(birdwyn\.env|relay\.json|wrangler\.jsonc|.*\.keystore|apk_keystore\.json)$|data_birds/'
