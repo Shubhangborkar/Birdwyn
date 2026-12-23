@@ -1,0 +1,46 @@
+# --- Private: never commit -------------------------------------------------
+# Bird detections, recordings, settings, push keys, relay secret, APK signing key
+server/data_birds/
+# Face recognition photos and embeddings (people's faces stay on this laptop)
+server/data/
+# Camera / router login details
+go2rtc/go2rtc.yaml
+go2rtc/check-password.py
+*.keystore
+*.jks
+apk_keystore.json
+relay.json
+.env
+.dev.vars
+
+# --- Downloaded tools and build output (re-creatable) ----------------------
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.wrangler/
+tools/cloudflared
+go2rtc/go2rtc
+apk/sdk/
+apk/project/build/
+apk/project/app/build/
+apk/project/.gradle/
+apk/project/local.properties
+*.idsig
+
+# --- Your own setup (see birdwyn.env.example, worker/wrangler.example.jsonc) --
+birdwyn.env
+worker/wrangler.jsonc
+apk/project/twa-manifest.json
+server/app_web/assetlinks.json
+
+# --- Downloaded by scripts/setup.sh (BirdNET is CC BY-NC-SA, not bundled) ----
+server/models/
+
+# --- Kept on this laptop only: design drafts, old builds, face board --------
+BalconyBirds-app/
+dist/
+server/logos/
+server/mockups/
+server/faceboard.py
+view-eagle-eye.sh

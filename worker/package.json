@@ -1,0 +1,15 @@
+{
+  "name": "birdwyn-relay",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker that gives the Birdwyn phone app a permanent address",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "author": "Shubhang Borkar",
+  "license": "MIT",
+  "dependencies": {
+    "wrangler": "^4.176.0"
+  },
+  "private": true
+}

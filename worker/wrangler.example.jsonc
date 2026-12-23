@@ -1,0 +1,10 @@
+// Copy to wrangler.jsonc (ignored by git) and put in your own KV namespace id:
+//   cp wrangler.example.jsonc wrangler.jsonc
+//   npx wrangler kv namespace create BB      # prints the id to paste below
+{
+  "name": "birdwyn",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "kv_namespaces": [{ "binding": "BB", "id": "PASTE-YOUR-KV-NAMESPACE-ID" }]
+}

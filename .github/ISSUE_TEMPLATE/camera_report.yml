@@ -1,0 +1,24 @@
+name: Camera report
+description: Tell others a camera works (or doesn't) with Birdwyn
+labels: [camera]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Camera model
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: RTSP port and path
+      placeholder: "554, stream1"
+  - type: dropdown
+    id: works
+    attributes:
+      label: Does it work?
+      options: ["Yes, well", "Yes, but the mic is weak", "No"]
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (setup steps, accuracy, birds heard)

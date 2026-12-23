@@ -1,0 +1,11 @@
+name: Feature request
+description: Suggest an idea for Birdwyn
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: The problem it solves, or what it would let you do.
+    validations:
+      required: true

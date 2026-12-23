@@ -1,0 +1,14 @@
+{
+  "name": "birdwyn-apk",
+  "version": "1.0.0",
+  "description": "Regenerates the Birdwyn Android (TWA) project with Bubblewrap",
+  "scripts": {
+    "generate": "node gen.mjs"
+  },
+  "author": "Shubhang Borkar",
+  "license": "MIT",
+  "dependencies": {
+    "@bubblewrap/cli": "^1.28.1"
+  },
+  "private": true
+}

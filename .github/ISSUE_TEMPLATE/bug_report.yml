@@ -1,0 +1,29 @@
+name: Bug report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for reporting! Please remove IP addresses, login links and relay addresses before posting."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Terminal output
+      render: text
+  - type: input
+    id: camera
+    attributes:
+      label: Camera model
+      placeholder: e.g. Tapo C210
+  - type: input
+    id: system
+    attributes:
+      label: Computer / OS
+      placeholder: e.g. Ubuntu 24.04 on a laptop, Raspberry Pi 5

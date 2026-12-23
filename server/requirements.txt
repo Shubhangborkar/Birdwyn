@@ -1,0 +1,7 @@
+# Birdwyn server (Python 3.10+). Installed by scripts/setup.sh into server/.venv
+ai-edge-litert>=2.0          # runs the BirdNET TFLite model
+numpy>=1.26
+opencv-python-headless>=4.9  # dashboard images and video frames
+pywebpush>=2.0               # push alerts to your phone
+py-vapid>=1.9
+cryptography>=42
