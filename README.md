@@ -16,6 +16,8 @@ and the audio never leaves your house.
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-0ea5e9)
 ![Platform: Linux](https://img.shields.io/badge/runs%20on-Linux-64748b)
 
+[![Watch it in action on Instagram](https://img.shields.io/badge/%E2%96%B6%20Watch%20it%20in%20action-Instagram%20reel-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/reel/DhQWhLLzznI/)
+
 <img src="docs/images/phone-screens.png" alt="Birdwyn phone app: home, today's birds, weather insights and milestones" width="100%">
 
 </div>
